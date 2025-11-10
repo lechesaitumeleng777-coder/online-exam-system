@@ -1,0 +1,140 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Online Examination - Exam Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #2980b9;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .question {
+      margin-bottom: 25px;
+    }
+
+    .question h3 {
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+
+    input[type="radio"] {
+      margin-right: 8px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      background-color: #2980b9;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #1f6391;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Online Examination System</h1>
+  </header>
+
+  <div class="container">
+    <h2> Exam - Web Design Basics</h2>
+
+    <form action="result.html" method="post">
+
+      <div class="question">
+        <h3>1. What does HTML stand for?</h3>
+        <label><input type="radio" name="q1" value="A"> Hyper Text Markup Language</label>
+        <label><input type="radio" name="q1" value="B"> High Text Machine Language</label>
+        <label><input type="radio" name="q1" value="C"> Hyper Tabular Markup Language</label>
+        <label><input type="radio" name="q1" value="D"> None of these</label>
+      </div>
+
+      <div class="question">
+        <h3>2. Which of the following is a CSS framework?</h3>
+        <label><input type="radio" name="q2" value="A"> Bootstrap</label>
+        <label><input type="radio" name="q2" value="B"> Python</label>
+        <label><input type="radio" name="q2" value="C"> Java</label>
+        <label><input type="radio" name="q2" value="D"> SQL</label>
+      </div>
+
+      <div class="question">
+        <h3>3. Which tag is used to link a CSS file to an HTML document?</h3>
+        <label><input type="radio" name="q3" value="A">&lt;script&gt;</label>
+        <label><input type="radio" name="q3" value="B">&lt;link&gt;</label>
+        <label><input type="radio" name="q3" value="C">&lt;style&gt;</label>
+        <label><input type="radio" name="q3" value="D">&lt;meta&gt;</label>
+      </div>
+
+      <div class="question">
+        <h3>4. Which HTML tag is used to display images?</h3>
+        <label><input type="radio" name="q4" value="A">&lt;img&gt;</label>
+        <label><input type="radio" name="q4" value="B">&lt;picture&gt;</label>
+        <label><input type="radio" name="q4" value="C">&lt;image&gt;</label>
+        <label><input type="radio" name="q4" value="D">&lt;photo&gt;</label>
+      </div>
+
+      <div class="question">
+        <h3>5. Which property is used to change text color in CSS?</h3>
+        <label><input type="radio" name="q5" value="A"> text-color</label>
+        <label><input type="radio" name="q5" value="B"> font-color</label>
+        <label><input type="radio" name="q5" value="C"> color</label>
+        <label><input type="radio" name="q5" value="D"> background-color</label>
+      </div>
+
+      <button type="submit">Submit Exam</button>
+    </form>
+
+    <footer>
+      <p>Good luck! Your answers will be automatically submitted once you click "Submit Exam".</p>
+    </footer>
+  </div>
+
+ 
+    
+          <a href="Dashboard.html" class="btn-dashboard">⇦ Back to Dashboard</a>
+</body>
+</html>
